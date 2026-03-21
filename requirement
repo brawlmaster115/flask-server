@@ -1,3 +1,4 @@
 flask
 pandas
 gunicorn==25.1.0
+python-3.11.9
